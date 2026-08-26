@@ -21,27 +21,6 @@ docs/agent-guidelines.md
 AGENTS.md
 CLAUDE.md
 
-# Local-only Gabby character media. The portfolio keeps the family example and
-# neutral templates; these development assets remain available locally.
-assets/characters/baby_box/
-assets/characters/cakey/
-assets/characters/carlita/
-assets/characters/catrat/
-assets/characters/dj_catnip/
-assets/characters/gabby/
-assets/characters/kitty_fairy/
-assets/characters/marty_the_party_cat/
-assets/characters/mercat/
-assets/characters/pandy/
-assets/characters/pillow_cat/
-assets/games/memory/cards/v1/baby_box.webp
-assets/games/memory/cards/v1/cakey.webp
-assets/games/memory/cards/v1/carlita.webp
-assets/games/memory/cards/v1/gabby.webp
-assets/games/memory/cards/v1/mercat.webp
-assets/games/memory/cards/v1/pandy.webp
-assets/games/memory/decks/starter_deck.json
-
 # Credentials and local environment configuration
 .env*
 !.env.example

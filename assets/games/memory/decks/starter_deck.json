@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "starter_deck",
+  "name": "Starter Friends",
+  "setId": "starter",
+  "cardBackId": "cardback_default",
+  "cardFrontPackId": "cardfronts_v1",
+  "levels": [
+    {
+      "id": "easy_1",
+      "label": "Easy 1",
+      "pairCount": 6,
+      "characterPool": ["baby_box", "cakey", "carlita", "gabby", "mercat", "pandy"],
+      "rules": {
+        "revealDelayMs": 900,
+        "allowHints": false,
+        "scoreMode": "moves"
+      }
+    }
+  ]
+}

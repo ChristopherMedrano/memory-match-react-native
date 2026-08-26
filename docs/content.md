@@ -8,9 +8,10 @@ levels, character pools, and rule values.
 `src/content/assetManifest.ts` maps stable asset IDs to local React Native
 assets. This keeps game rules, display data, and media references separate.
 
-The repository includes the family example content and a reusable character
-template under `assets/templates/character/`. The template provides a neutral
-image placeholder and text/JSON starting points without including audio.
+The repository includes bundled starter and family-example content, plus a
+reusable character template under `assets/templates/character/`. The template
+provides a neutral image placeholder and text/JSON starting points without
+including audio.
 
 ## Using the Sample Deck
 

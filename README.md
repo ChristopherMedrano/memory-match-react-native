@@ -17,17 +17,13 @@ test coverage.
 - Automated verification for gameplay, content validation, navigation, and UI
   behavior.
 
-## Local Verification
+## Run Locally
 
 Requires Node.js 20 or later.
 
-This source snapshot demonstrates the architecture, UI, and test suite. Some
-development media remains local and is intentionally excluded from this
-portfolio repository, so a fresh checkout is not presented as a runnable build.
-
 ```bash
 npm install
-npm test
+npm start
 ```
 
 Run the quality checks with:
@@ -38,8 +34,7 @@ npm run lint
 npm run typecheck
 ```
 
-Use `npm run test:coverage` to generate a local coverage report. A local build
-can be started with `npm start` when the development media is available.
+Use `npm run test:coverage` to generate a local coverage report.
 
 ## Quality
 
