@@ -12,6 +12,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { preloadBundledAssets } from "../content/preloadAssets";
 import { SkinBackground } from "../ui/SkinBackground";
+import { WebPresentationShell } from "../ui/WebPresentationShell";
 import { AppNavigator, transparentNavigationTheme } from "./navigation";
 
 void SplashScreen.preventAutoHideAsync();
@@ -44,13 +45,15 @@ export default function App() {
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <SkinBackground>
-        <SafeAreaProvider>
-          <NavigationContainer theme={transparentNavigationTheme}>
-            <AppNavigator />
-          </NavigationContainer>
-        </SafeAreaProvider>
-      </SkinBackground>
+      <WebPresentationShell>
+        <SkinBackground>
+          <SafeAreaProvider>
+            <NavigationContainer theme={transparentNavigationTheme}>
+              <AppNavigator />
+            </NavigationContainer>
+          </SafeAreaProvider>
+        </SkinBackground>
+      </WebPresentationShell>
     </GestureHandlerRootView>
   );
 }

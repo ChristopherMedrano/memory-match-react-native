@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useEffect, useId } from "react";
 import type { ImageSourcePropType, StyleProp, ViewStyle } from "react-native";
-import { Image, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, Text, View } from "react-native";
 import Animated, {
   Easing,
   useAnimatedStyle,
@@ -14,6 +14,7 @@ import Svg, { Defs, LinearGradient, Rect, Stop } from "react-native-svg";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import packageInfo from "../../package.json";
 import { Friend } from "../ui/Friend";
+import { usePresentationViewport } from "../ui/PresentationViewport";
 import { ThemedButton } from "../ui/primitives/ThemedButton";
 import { ThemedPanel } from "../ui/primitives/ThemedPanel";
 import { colors, layout, radii, spacing, typography } from "../ui/theme";
@@ -79,7 +80,7 @@ function Avatar({ source, size }: { source: ImageSourcePropType; size: number })
 export function HomeScreen({ onPlay, onGallery }: HomeScreenProps) {
   const showVersionFooter = process.env.EXPO_PUBLIC_SHOW_VERSION_FOOTER === "true";
   const insets = useSafeAreaInsets();
-  const { width, height } = useWindowDimensions();
+  const { width, height } = usePresentationViewport();
 
   // Phones keep the hand-tuned mobile layout (scale 1). Tablets have far more
   // real estate, so the hero scales up to fill more of the screen instead of

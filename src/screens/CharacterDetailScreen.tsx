@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Image, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, Text, View } from "react-native";
 import { Audio } from "expo-av";
 import { catchphrases, heroImages } from "../content/assetManifest";
 import { useLoadedContent } from "../content/contentStore";
@@ -8,6 +8,7 @@ import { ThemedButton } from "../ui/primitives/ThemedButton";
 import { ThemedFallback } from "../ui/primitives/ThemedFallback";
 import { ThemedPanel } from "../ui/primitives/ThemedPanel";
 import { SafeScreen } from "../ui/SafeScreen";
+import { usePresentationViewport } from "../ui/PresentationViewport";
 import { CircleBackButton, ScreenHeader } from "../ui/ScreenHeader";
 import { colors, radii, spacing, typography } from "../ui/theme";
 
@@ -38,7 +39,7 @@ export function CharacterDetailScreen({ characterId, onBack, route }: CharacterD
     content && selectedCharacterId ? content.charactersById[selectedCharacterId] : undefined;
   const soundRef = useRef<LoadedSound | null>(null);
   const [audioStatus, setAudioStatus] = useState<string | null>(null);
-  const { width } = useWindowDimensions();
+  const { width } = usePresentationViewport();
   const isCompact = width < 760;
 
   useEffect(() => {

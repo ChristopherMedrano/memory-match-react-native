@@ -19,20 +19,18 @@ engine, reusable themed UI primitives, and automated verification.
 
 ## Featured Screens
 
-![Welcome screen](docs/images/live-memory-card-game-welcome.jpg)
+Desktop web is presented in a centered landscape tablet frame while tablet and
+phone viewports retain the app's full-viewport layout.
 
-![In-progress game board with two matched pairs](docs/images/live-memory-card-game-in-progress.jpg)
+![Home screen in the tablet frame](artifacts/screenshots/home-tablet-frame.png)
 
-<details>
-<summary><strong>Full screenshot tour</strong> — deck selection, Friends Gallery, and character detail</summary>
+![Deck selection in the tablet frame](artifacts/screenshots/deck-select-tablet-frame.png)
 
-![Friends gallery](docs/images/live-memory-card-game-friends.jpg)
+![Memory game board with centered card rows](artifacts/screenshots/game-tablet-frame.png)
 
-![Friend detail](docs/images/live-memory-card-game-friend-detail.jpg)
+![Friends gallery in the tablet frame](artifacts/screenshots/gallery-tablet-frame.png)
 
-![Deck selection](docs/images/live-memory-card-game-decks.jpg)
-
-</details>
+![Friend detail in the tablet frame](artifacts/screenshots/character-detail-tablet-frame.png)
 
 ## What It Demonstrates
 
