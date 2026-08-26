@@ -9,8 +9,12 @@
     ],
     "platforms": [
       "ios",
-      "android"
+      "android",
+      "web"
     ],
+    "web": {
+      "output": "single"
+    },
     "android": {},
     "ios": {
       "bundleIdentifier": "com.example.memorymatchportfolio",
