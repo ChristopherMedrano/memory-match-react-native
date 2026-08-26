@@ -1,9 +1,38 @@
 # Memory Match Portfolio Demo
 
 A landscape, offline-first memory-card game built with Expo, React Native, and
-TypeScript. This repository highlights a data-driven content model, a
-UI-independent game-state engine, reusable themed UI primitives, and automated
-test coverage.
+TypeScript. It showcases data-driven content, a UI-independent game-state
+engine, reusable themed UI primitives, and automated verification.
+
+**Live demo:** [cthecoder.io/memory-card-game](https://cthecoder.io/memory-card-game)
+
+## Engineering Highlights
+
+- Pure, deterministic memory-game rules with injectable shuffling for reliable
+  tests.
+- Schema-validated, data-driven decks and character profiles that can change
+  without changing game rules.
+- A React Native UI separated from game state and content loading boundaries.
+- An Expo web export deployed as a static site through Amazon S3 and CloudFront.
+- Jest, ESLint, TypeScript, and coverage checks in GitHub Actions on every push
+  and pull request.
+
+## Featured Screens
+
+![Welcome screen](docs/images/live-memory-card-game-welcome.jpg)
+
+![In-progress game board with two matched pairs](docs/images/live-memory-card-game-in-progress.jpg)
+
+<details>
+<summary><strong>Full screenshot tour</strong> — deck selection, Friends Gallery, and character detail</summary>
+
+![Friends gallery](docs/images/live-memory-card-game-friends.jpg)
+
+![Friend detail](docs/images/live-memory-card-game-friend-detail.jpg)
+
+![Deck selection](docs/images/live-memory-card-game-decks.jpg)
+
+</details>
 
 ## What It Demonstrates
 
@@ -26,6 +55,12 @@ npm install
 npm start
 ```
 
+To open the web build locally:
+
+```bash
+npm start -- --web
+```
+
 Run the quality checks with:
 
 ```bash
@@ -38,17 +73,31 @@ Use `npm run test:coverage` to generate a local coverage report.
 
 ## Quality
 
-GitHub Actions runs Jest, ESLint, TypeScript typechecking, and coverage on every
-push and pull request.
+GitHub Actions uses Node.js 20 and runs Jest, ESLint, TypeScript typechecking,
+and coverage on every push and pull request.
 
 ## Walkthrough
 
 1. Open the landscape home screen and select **Play**.
-2. Choose the **Family Fun** deck and its **Family Easy** five-pair level.
+2. Choose either deck; its round opens immediately.
 3. Reveal two cards to make a move. Matching pairs stay visible; mismatches
    turn back over after 900 ms.
-4. Continue until all five pairs are matched, then use **Restart** to begin a
-   freshly shuffled round.
+4. Continue until all pairs are matched, then use **Restart** to begin a freshly
+   shuffled round.
+5. From the home screen, select **Friends**, choose a friend, and open that
+   character's profile for their facts, bio, and catchphrase.
+
+## Architecture at a Glance
+
+```text
+Bundled JSON content + media
+            ↓
+Schema validation + content loader
+            ↓
+Pure memory engine ←→ React Native UI and screens
+            ↓
+Expo web export → Amazon S3 → CloudFront → cthecoder.io
+```
 
 ## Project Structure
 
@@ -82,6 +131,3 @@ modeled without changing game logic.
 The demo uses bundled runtime content under `assets/`. This independent
 educational project is not affiliated with, endorsed by, or sponsored by
 Gabby's Dollhouse or its rights holders.
-
-Local archives, credentials, generated reports, and development-only working
-material are excluded through `.gitignore` and are not part of this project.

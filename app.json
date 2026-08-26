@@ -15,6 +15,9 @@
     "web": {
       "output": "single"
     },
+    "experiments": {
+      "baseUrl": "/memory-card-game"
+    },
     "android": {},
     "ios": {
       "bundleIdentifier": "com.example.memorymatchportfolio",

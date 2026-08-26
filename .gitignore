@@ -50,3 +50,6 @@ yarn-debug.log*
 yarn-error.log*
 *.log
 .DS_Store
+
+# Local deployment notes contain account-specific operational details.
+.github/aws-s3-cloudfront-deployment-runbook.md
