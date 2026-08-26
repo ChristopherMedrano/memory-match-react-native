@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "sample_deck",
+  "name": "Sample Deck",
+  "setId": "sample",
+  "cardBackId": "cardback_default",
+  "cardFrontPackId": "cardfronts_v1",
+  "levels": [
+    {
+      "id": "easy_sample",
+      "label": "Sample Easy",
+      "pairCount": 4,
+      "characterPool": [
+        "sample_one",
+        "sample_two",
+        "sample_three",
+        "sample_four"
+      ],
+      "rules": {
+        "revealDelayMs": 900,
+        "allowHints": false,
+        "scoreMode": "moves"
+      }
+    }
+  ]
+}

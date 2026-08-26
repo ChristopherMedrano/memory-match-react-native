@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "family_example_deck",
+  "name": "Family Example",
+  "setId": "family_example",
+  "cardBackId": "cardback_default",
+  "cardFrontPackId": "cardfronts_v1",
+  "levels": [
+    {
+      "id": "easy_family",
+      "label": "Family Easy",
+      "pairCount": 5,
+      "characterPool": ["benji", "cassie", "dad", "grandma", "mom"],
+      "rules": {
+        "revealDelayMs": 900,
+        "allowHints": false,
+        "scoreMode": "moves"
+      }
+    }
+  ]
+}

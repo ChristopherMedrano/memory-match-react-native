@@ -1,0 +1,6 @@
+Name: [Display name]
+Bio: [Short profile description]
+Birthday: [Month Day]
+Favorite Room: [Room]
+Hobby: [Hobby]
+Favorite Song: [Song]

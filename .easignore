@@ -1,0 +1,29 @@
+# Local dependencies and generated output
+node_modules/
+.expo/
+dist/
+coverage/
+npm-debug.log*
+
+# Local/private notes and archived working material
+.env*
+.notes/
+.archive/
+
+# Project planning, workflow, and agent tooling not needed for native builds
+.cursor/
+.github/
+docs/
+specs/
+tools/
+AGENTS.md
+CLAUDE.md
+README.md
+
+# AI/design/reference material not imported by the runtime app
+ai/
+game-design/
+
+# Tests are validated before build and are not needed inside EAS build archives
+__tests__/
+**/__tests__/

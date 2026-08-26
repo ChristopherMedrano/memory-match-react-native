@@ -1,0 +1,15 @@
+{
+  "id": "sample_character",
+  "displayName": "Sample Character",
+  "bio": "Replace this text with a short profile.",
+  "heroImageId": "hero_sample_character",
+  "catchphraseAudioId": "Unknown",
+  "facts": [
+    { "label": "Birthday", "value": "Month Day" },
+    { "label": "Favorite Room", "value": "Room" },
+    { "label": "Hobby", "value": "Hobby" },
+    { "label": "Favorite Song", "value": "Song" }
+  ],
+  "tags": ["sample"],
+  "setId": "sample_set"
+}

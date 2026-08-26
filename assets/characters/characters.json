@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "baby_box",
+      "displayName": "Baby Box",
+      "bio": "Baby Box is inventive, hardworking, and creative. Whenever there\u2019s a problem, this resourceful cat can always be counted on to create or invent just the thing to save the day!",
+      "heroImageId": "hero_baby_box",
+      "catchphraseAudioId": "catch_baby_box",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "June 4"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Craft Room"
+        },
+        {
+          "label": "Hobby",
+          "value": "Crafting"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Craft-Y-Riffic"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "benji",
+      "displayName": "Benji",
+      "bio": "Unknown",
+      "heroImageId": "hero_benji",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "May 11"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Garage"
+        },
+        {
+          "label": "Hobby",
+          "value": "Playing with cars"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Spider man theme song"
+        }
+      ],
+      "tags": [
+        "family"
+      ],
+      "setId": "family_default"
+    },
+    {
+      "id": "cakey",
+      "displayName": "Cakey Cat",
+      "bio": "Half kitty, half cupcake, Cakey Cat is the easily-excitable cupcake in the kitchen! Spunky yet sensitive, Cakey can go from super happy to really worried in the blink of an eye. Keep an eye out for his sprinkles, cause they\u2019ll let you know exactly what he\u2019s feeling.",
+      "heroImageId": "hero_cakey",
+      "catchphraseAudioId": "catch_cakey",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "December 15"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Kitchen"
+        },
+        {
+          "label": "Hobby",
+          "value": "Baking"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Sprinkle Party"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "carlita",
+      "displayName": "Carlita",
+      "bio": "Meet Carlita, part racecar and part cat, she\u2019s charismatic, outgoing, and very confident...as long as she\u2019s doing things she already knows she\u2019s good at. But when she\u2019s asked to try something new, her fear of failure causes her to avoid it, bringing out more of her scaredy-cat side. No matter what though, she\u2019s always up to race around with her friends on their next adventure!",
+      "heroImageId": "hero_carlita",
+      "catchphraseAudioId": "catch_carlita",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "July 9"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Play Room"
+        },
+        {
+          "label": "Hobby",
+          "value": "Racing"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Let's Go For A Ride"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "cassie",
+      "displayName": "Cassie",
+      "bio": "Unknown",
+      "heroImageId": "hero_cassie",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "August 31"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Under the blankets"
+        },
+        {
+          "label": "Hobby",
+          "value": "Karate"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Cruel Summer"
+        }
+      ],
+      "tags": [
+        "family"
+      ],
+      "setId": "family_default"
+    },
+    {
+      "id": "catrat",
+      "displayName": "CatRat",
+      "bio": "Meet CatRat, the playful, squeezable, collector of all things shiny. Thanks to his delicate bone structure, there\u2019s no space too small for him to squeeze in or out of. Which means you never know when he\u2019s going to appear out of nowhere from somewhere inside the dollhouse! While he\u2019s a but of a know-it-all and always thinks he has the answers to any problem that arises, he really does have a good heart, and can always make his friends laugh.",
+      "heroImageId": "hero_catrat",
+      "catchphraseAudioId": "catch_catrat",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "November 24"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Hidden Passageways"
+        },
+        {
+          "label": "Hobby",
+          "value": "Shiny things"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "You Can't Spell Meow Without ME!"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "dad",
+      "displayName": "Dad",
+      "bio": "Unknown",
+      "heroImageId": "hero_dad",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "Unknown"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Unknown"
+        },
+        {
+          "label": "Hobby",
+          "value": "Unknown"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Unknown"
+        }
+      ],
+      "tags": [
+        "family"
+      ],
+      "setId": "family_default"
+    },
+    {
+      "id": "dj_catnip",
+      "displayName": "DJ Catnip",
+      "bio": "The hoodie-wearing DJ Catnip is the group\u2019s music specialist. From jamming on instruments to mixing up beats, Catnip uses music to help everyone find their groove, get out of troublesome situations (when the need arises), and just make sure his friends have a cat-tastic time!",
+      "heroImageId": "hero_dj_catnip",
+      "catchphraseAudioId": "catch_dj_catnip",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "October 5"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Music Room"
+        },
+        {
+          "label": "Hobby",
+          "value": "Music"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "The Music In You"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "gabby",
+      "displayName": "Gabby",
+      "bio": "Meet Gabby, a positive, determined, and just a little bit klutzy, kid who's not afraid to be herself! She loves cats, cooking, pretending, and of course, being with all of her friends. Join her on her adventures as she gets into silly situations, makes unforgettable memories with her best friends, and embraces any mistakes along the way.",
+      "heroImageId": "hero_gabby",
+      "catchphraseAudioId": "catch_gabby",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "February 17"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Her Bedroom"
+        },
+        {
+          "label": "Hobby",
+          "value": "Learning"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Hey Gabby!"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "grandma",
+      "displayName": "Grandma",
+      "bio": "Unknown",
+      "heroImageId": "hero_grandma",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "June 1"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Her apt"
+        },
+        {
+          "label": "Hobby",
+          "value": "Phonecalls"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Unknown"
+        }
+      ],
+      "tags": [
+        "family"
+      ],
+      "setId": "family_default"
+    },
+    {
+      "id": "kitty_fairy",
+      "displayName": "Kitty Fairy",
+      "bio": "Meet Kitty Fairy, the tiny cat with wings who lives in the Fairy Tail Garden. Very gentle and nurturing, Kitty Fairy likes to keep a caring eye on all of her dollhouse friends. Always the kitty-with-a-plan, she crumbles when things don\u2019t go as expected, but luckily with her Garden Magic, she always helps set things back in order!",
+      "heroImageId": "hero_kitty_fairy",
+      "catchphraseAudioId": "catch_kitty_fairy",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "April 14"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Fairy Tail Garden"
+        },
+        {
+          "label": "Hobby",
+          "value": "Gardening"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "The Magic Of The Garden"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "marty_the_party_cat",
+      "displayName": "Marty the Party Cat",
+      "bio": "Marty the Party Cat is an exuberant goofball with long arms and legs that can stretch and wheels that pop out of his sneakers. His big heart and ability to laugh at himself make him irresistibly fun and loveable. He can use his Party Tail to magically change the look of the Party Room to fit any occasion. He loves to sing and dance, play games, and throw confetti!",
+      "heroImageId": "hero_marty_the_party_cat",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "September 13"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Party Room"
+        },
+        {
+          "label": "Hobby",
+          "value": "Partying"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Any Dance Song!"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "mercat",
+      "displayName": "MerCat",
+      "bio": "MerCat believes there\u2019s nothing more important than feeling good, looking good, and doing good. As the resident scientist, she can always be found in the bathroom and in the middle of a \u201cspa science\u201d experiment trying to find a cure or solution.",
+      "heroImageId": "hero_mercat",
+      "catchphraseAudioId": "catch_mercat",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "May 1"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Bathroom"
+        },
+        {
+          "label": "Hobby",
+          "value": "Bath Time"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Spa Science"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "mom",
+      "displayName": "Mom",
+      "bio": "Unknown",
+      "heroImageId": "hero_mom",
+      "catchphraseAudioId": "Unknown",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "April 15"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Laundry Room"
+        },
+        {
+          "label": "Hobby",
+          "value": "Shopping"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Unknown"
+        }
+      ],
+      "tags": [
+        "family"
+      ],
+      "setId": "family_default"
+    },
+    {
+      "id": "pandy",
+      "displayName": "Pandy Paws",
+      "bio": "Pandy Paws (part panda, part cat of course), is Gabby\u2019s best stuffed animal friend. Always up for adventures, hugs, or snacks, he\u2019s the perfect cat to get into all sorts of mischief with! But watch out...he may just surprise you with a HUG ATTACK! He makes a pretty good snuggle buddy, so don\u2019t worry too much.",
+      "heroImageId": "hero_pandy",
+      "catchphraseAudioId": "catch_pandy",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "January 21"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Whole dollhouse"
+        },
+        {
+          "label": "Hobby",
+          "value": "Hugging"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Living In The Meow/Snacky In My Packy"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    },
+    {
+      "id": "pillow_cat",
+      "displayName": "Pillow Cat",
+      "bio": "Pillow Cat is the homebody cat that is content to lie around all day. She\u2019s often found sleeping in the bedroom, which is exactly where she stays when it\u2019s time for a story! There, she and her friends watch as their stories and dreams come alive right before their eyes. But, even if she prefers to stay in her comfort zone, Pillow Cat is always willing to go along with whatever adventure her friends have planned.",
+      "heroImageId": "hero_pillow_cat",
+      "catchphraseAudioId": "catch_pillow_cat",
+      "facts": [
+        {
+          "label": "Birthday",
+          "value": "March 2"
+        },
+        {
+          "label": "Favorite Room",
+          "value": "Bedroom"
+        },
+        {
+          "label": "Hobby",
+          "value": "Reading"
+        },
+        {
+          "label": "Favorite Song",
+          "value": "Roll With It"
+        }
+      ],
+      "tags": [
+        "Gabby's Dollhouse"
+      ],
+      "setId": "gabby_default"
+    }
+  ]
+}

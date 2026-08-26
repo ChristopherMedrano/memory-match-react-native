@@ -1,0 +1,73 @@
+# Public portfolio repository policy
+#
+# The tracked project is intentionally limited to source, tests, build tooling,
+# and documentation that is safe to show publicly. The ignored paths below may
+# contain personal material, source/reference assets, generated output, or
+# provider-specific project metadata. Do not force-add them.
+
+# Archived, private, and retired local-only material. Keep the legacy root
+# paths ignored so archived working folders cannot be restored accidentally.
+.archive/
+.notes/
+.claude/
+.cursor/
+.specify/
+ai/
+specs/
+game-design/
+tools/
+docs/expo-eas-reference.md
+docs/agent-guidelines.md
+AGENTS.md
+CLAUDE.md
+
+# Local-only Gabby character media. The portfolio keeps the family example and
+# neutral templates; these development assets remain available locally.
+assets/characters/baby_box/
+assets/characters/cakey/
+assets/characters/carlita/
+assets/characters/catrat/
+assets/characters/dj_catnip/
+assets/characters/gabby/
+assets/characters/kitty_fairy/
+assets/characters/marty_the_party_cat/
+assets/characters/mercat/
+assets/characters/pandy/
+assets/characters/pillow_cat/
+assets/games/memory/cards/v1/baby_box.webp
+assets/games/memory/cards/v1/cakey.webp
+assets/games/memory/cards/v1/carlita.webp
+assets/games/memory/cards/v1/gabby.webp
+assets/games/memory/cards/v1/mercat.webp
+assets/games/memory/cards/v1/pandy.webp
+assets/games/memory/decks/starter_deck.json
+
+# Credentials and local environment configuration
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.mobileprovision
+*.der
+*.p8
+*-token.txt
+*credentials*.json
+.npmrc
+google-services.json
+GoogleService-Info.plist
+
+# Local builds, dependencies, and diagnostics
+node_modules/
+.expo/
+.superpowers/
+dist/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.DS_Store

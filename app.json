@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Memory Match Portfolio Demo",
+    "slug": "memory-match-portfolio-demo",
+    "version": "0.1.0",
+    "orientation": "landscape",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "android": {},
+    "ios": {
+      "bundleIdentifier": "com.example.memorymatchportfolio",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
